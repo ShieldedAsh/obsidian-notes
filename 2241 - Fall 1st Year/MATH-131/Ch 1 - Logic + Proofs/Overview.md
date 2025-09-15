@@ -1,0 +1,2 @@
+- Rules of logic specify meaning of statements and help us build arguments.
+- Wherever and whenever we want to "show" something is true, we will prove it.
