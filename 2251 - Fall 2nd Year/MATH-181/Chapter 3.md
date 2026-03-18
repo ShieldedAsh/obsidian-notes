@@ -119,3 +119,160 @@ $$
 $$
 6x + \frac{1}{x^{3/2}}-3x-\frac{2}{x^{3/2}} = 3-x^{-3/2}
 $$
+
+### Derivatives of Trig Functions
+
+$\sin(x)$
+$$
+\frac{d}{dx} \sin(x) = \cos(x)
+$$
+$\cos(x)$
+$$
+\frac{d}{dx}\cos(x)=-\sin(x)
+$$
+$\tan(x)$
+$$
+\frac{d}{dx}\tan(x) = \sec^2x
+$$
+$\csc(x)$
+$$
+\frac{d}{dx}\csc(x)=-\csc \cdot \cot(x)
+$$
+$\sec(x)$
+$$
+\frac{d}{dx}\sec(x)=\tan(x) \sec(x)
+$$
+$\cot(x)$
+$$
+\frac{d}{dx}\cot(x)=-\csc^2(x)
+$$
+
+## Chain Rule (FUCKKKKKKKKKKK)
+
+If $f$ and $g$ are differentiable functions of x, then the composition $f(g(x))$ is differentiable. Moreover:
+$$
+\frac{d}{dx}f(g(x)) = f'g(x) \cdot g'(x)
+$$
+Ex.
+Compute $\frac{d}{dx} \sin(x^2)$
+$$
+\frac{d}{dx}\sin(x^2)= \cos(x^2) \cdot 2x = 2x\cos(x^2)
+$$
+
+Ex.
+Compute $\frac{d}{dx}\sin^2x$
+
+$$
+\frac{d}{dx}\sin^2x=2\sin x \cdot \cos x=\sin 2x
+$$
+
+## Implicit Differentiation (FUCK YOU EVEN MORE)
+
+Ex. Compute $\frac{dy}{dx}$ if $x^2 + y^2 = 25$
+$$
+\frac{d}{dx} x^2+y^2 = \frac{d}{dx}25
+$$
+$$
+2x + 2y \cdot \frac{dy}{dx} = 0
+$$
+Basically for every y term you differentiate, add $\frac{dy}{dx}$ to it and then solve for it
+
+### Logarithms and Inverse Trig Functions
+
+$$
+\frac{d}{dx} \log_{b}x = \frac{1}{x\ln b}
+$$
+
+### Log Differentiation
+
+Example
+
+$$
+\ln y = \ln\left( \frac{x^{3/4} \cdot (x^2+1)^{1/2}}{(3x + 2)^5} \right)
+$$
+$$
+\ln y = \ln(x^{3/4}) + \ln((x^2+1)^{1/2}) - 5\ln(3x+2)
+$$
+$$
+\ln y=\frac{3}{4}\ln(x)+\frac{1}{2}\ln(x^2+1)-5\ln(3x+2)
+$$
+Now do implicit differentiation
+$$
+\frac{1}{y} \cdot \frac{dy}{dx} = \frac{3}{4} \cdot \frac{1}{x} + \frac{1}{2} \cdot \frac{2x}{x^2+1} - 5 \frac{3}{3x+2}
+$$
+Solve for dy/dx
+$$
+\frac{dy}{dx} = y[\dots] = \frac{x^{3/4} \cdot (x^2+1)^{1/2}}{(3x+2)^5} \cdot \frac{3}{4} \cdot \frac{1}{x} + \frac{1}{2}\dots
+$$
+Ex. 
+Differentiate $y=x^x$
+
+$$
+\ln y=\ln(x^x)
+$$
+$$
+\ln y=x\ln x
+$$
+$$
+\frac{1}{y} \cdot \frac{dy}{dx} = x\cdot \frac{1}{x} + \ln x + 1
+$$
+$$
+\frac{dy}{dx} = y(1+\ln x) = x^x(1 + \ln x)
+$$
+## Inverse Trig Derivatives
+
+arcsin
+$$
+\frac{d}{dx}(\sin y) = \frac{d}{dx}x
+$$
+$$
+\cos y \cdot \frac{dy}{dx} = 1
+$$
+$$
+\frac{dy}{dx} = \frac{1}{\cos y}
+$$
+$$
+\frac{dy}{dx} = \frac{1}{\sqrt{ 1-x^2 }}
+$$
+
+arccos
+$$
+\frac{d}{dx}\arccos x=\frac{-1}{\sqrt{ 1-x^2 }}
+$$
+arctan
+$$
+\frac{d}{dx}\arctan x=\frac{1}{1+x^2}
+$$
+arccsc
+$$
+\frac{d}{dx}\frac{-1}{x\sqrt{ x^2-1 }}
+$$
+arccsc
+$$
+\frac{d}{dx}\frac{1}{x\sqrt{ x^2-1 }}
+$$
+
+arccot
+$$
+\frac{d}{dx}\arctan x=\frac{-1}{1+x^2}
+$$
+Ex.
+Find the derivative of $g(x) = \ln(xe^{-3x})$
+
+
+## Linear Approximations and Differentials
+
+The linear approximation of a function is given by
+$$
+L(x) = f'(a)(x-a)+f(a) = mx+b
+$$
+
+Ex.
+Find the linearization of $f(x) = \sqrt{ x+3 }$ at $a=1$ Use this to approximate the value $\sqrt{ 3.98 }$ and $\sqrt{ 4.05 }$
+
+$$
+y-f(1) = f'(1)(x-1)
+$$
+$$
+y=L(x)=\frac{1}{4}x+\frac{7}{4}
+$$
