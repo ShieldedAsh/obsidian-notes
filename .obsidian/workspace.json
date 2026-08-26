@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2255 - Spring 2nd Year/HIST-150/Unit 2 - Reordering the World.md",
+                "file": "2261 - Fall 3rd Year/HIST 252/The Tokugawa System.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Unit 2 - Reordering the World"
+              "title": "The Tokugawa System"
             }
           }
         ]
@@ -169,10 +169,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "18400902eb12d3d5",
+  "active": "10177b5faa3c5924",
   "lastOpenFiles": [
-    "2255 - Spring 2nd Year/IGME-236/Week 8.md",
+    "2261 - Fall 3rd Year/CSEC-140",
+    "2255 - Spring 2nd Year/IGME-236/Week 14.md",
+    "2261 - Fall 3rd Year/HIST 252/The Tokugawa System.md",
+    "2261 - Fall 3rd Year/HIST 252",
+    "2261 - Fall 3rd Year",
     "2255 - Spring 2nd Year/HIST-150/Unit 2 - Reordering the World.md",
+    "2255 - Spring 2nd Year/IGME-236/Week 12.md",
+    "2255 - Spring 2nd Year/IGME-236/Week 11.md",
+    "2255 - Spring 2nd Year/IGME-236/Week 10.md",
+    "2255 - Spring 2nd Year/IGME-236/Week 8.md",
     "2255 - Spring 2nd Year/HIST-150/Unit 1 - The Great Global Convergence.md",
     "2255 - Spring 2nd Year/IGME-236/Week 6.md",
     "2255 - Spring 2nd Year/IGME-236/Week 5.md",
@@ -207,15 +215,7 @@
     "2245 - Spring 1st Year/PHYS-111/Lecture 9. 3-24.md",
     "2245 - Spring 1st Year/MATH-185/Chapter 8.md",
     "2245 - Spring 1st Year/PHYS-111/Lecture 8. 3-20.md",
-    "2245 - Spring 1st Year/MATH-185/Chapter 5.md",
-    "2245 - Spring 1st Year/PHYS-111/Lecture 7. 3-3.md",
-    "2245 - Spring 1st Year/PHYS-111/Lecture 6. 2-24.md",
-    "2245 - Spring 1st Year/MATH-185/Chapter 4.md",
-    "2245 - Spring 1st Year/PHYS-111/Exam 1 Review.md",
-    "2245 - Spring 1st Year/PHYS-111/Lecture 4. 2-3.md",
     "2245 - Spring 1st Year/MATH-185",
-    "2245 - Spring 1st Year/PHYS-111",
-    "2245 - Spring 1st Year",
-    "2241 - Fall 1st Year/MATH-131/Ch 13"
+    "2245 - Spring 1st Year/PHYS-111"
   ]
 }

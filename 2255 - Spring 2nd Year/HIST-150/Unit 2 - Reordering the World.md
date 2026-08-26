@@ -65,3 +65,19 @@ The scramble for Africa is one of the most important events of European imperial
 ## The Berlin Conference
 
 By the 1880’s Europe had a large need for industrial materials and new markets, so European leaders met up in Berlin to discuss how to divide Africa under their rule for new markets. There were a few terms for the conference, mainly they had to effectively occupy the colonies. European powers had to notify one another that they were going after a specific territory, they didn’t want to go to war with each other. Freedom of trade and navigation between the colonies were also enforced and slave trade was banned for all of the colonies, however new forms of coerced labor were used to get around the abolition of slavery. The conference was to create a legal/moral framework for European empires to exist.
+
+## Winners and Losers of World War 1
+
+Civilians most notably lost out during World War 1, war became more destructive which displaced civilians and led to many casualties. In November 1914 the British set out to starve Germany into submission by blockading the country from receiving imports. Starvation would've caused rebellion and then caused them to lose the war. The situation in Germany by 1917 was dire and the German peoples' suffering became worse and worse. By 1917 it also affected soldiers because they started to soon run out of supplies. Germany had drained resources dry from their country and conquered lands so they started to repurpose church bells and pipes from homes in order to manufacture goods for the war effort. 800,000 Germans starved to death because of the blockade and many more succumbed to malnutrition. The German government was also massively destabilized when ending the war became a political movement, with mutiny's taking over the entire military. Social and political protests accompanied by unrest forced the Kaiser to abdicate the throne which then led to the new government instantly signing an armistice in 1918. 
+
+### The Ottoman Empire
+
+The Ottomans were a massive loser in the war, losing massive amounts of their territory even before the war due to nationalist movements and western imperialism, mostly in the case of Africa. Most of the territory they lost in Europe was due to nationalist movements. The Young Turks rose up in the 1800s who wanted a constitutional monarchy with a parliament and wanted the Sultan not to be the sole ruler of the Empire. 
+
+# Post World War 1
+# Age of Anxiety/Triumph of Imperialism
+
+Social Darwinism was used to justify imperialism by saying the subjects were simply not capable of self rule. Self Determination was celebrated for Poland and Czechoslovakia but not in the Middle East or Africa. Many in those areas questioned why they contributed to the war effort because they felt they did so much but got nothing in return. 
+
+The Banana Republics were a major part of the informal American Empire. Specifically, a Banana republic is a country who's government is mainly controlled by American Corporations usually focusing on export of one crop, mostly bananas. Many of these countries had dictators propped up by the United States in order to stay in power, they were basically informal puppet states. The US had many interventions in Latin America such as in Haiti where the US took over government finances in order to protect US financial interests and they also rewrote the constitution in order to protect US interests. The US also had soldiers on the island where they suppressed revolutions. Haiti was defacto not sovereign anymore. Nicaragua underwent a similar situation, the country was politically unstable and the US decided this was good enough reason to invade, marines occupied the country for over 20 years. 
+
